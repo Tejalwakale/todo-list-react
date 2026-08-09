@@ -287,47 +287,45 @@ body {
   font-weight: bold;
 }
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+/* Responsive Design */
 
 @media (max-width: 600px) {
-  .header {
-    padding: 40px 15px 70px;
-  }
+    .header {
+        padding: 40px 15px 70px;
+    }
 
-  .header h1 {
-    font-size: 30px;
-  }
+    .header h1 {
+        font-size: 30px;
+    }
 
-  .header p {
-    font-size: 14px;
-  }
+    .header p {
+        font-size: 14px;
+    }
 
-  .container {
-    width: 94%;
-  }
+    .container {
+        width: 94%
+    }
 
-  .add-todo {
-    flex-direction: column;
-    padding: 16px;
-  }
+    .add-todo {
+        flex-direction: column;
+        padding: 16p;
+    }
 
-  .add-todo button {
-    width: 100%;
-  }
+    .add-todo button {
+        width: 100%;
+    }
 
-  .todo-item {
-    align-items: flex-start;
-    padding: 15px;
-  }
+    .todo-item {
+        align-items: flex-start;
+        padding: 15px;
+    }
 
-  .todo-actions {
-    flex-direction: column;
-  }
+    .todo-actions {
+        flex-direction: column;
+    }
 
-  .todo-actions button {
-    padding: 7px 10px;
-  }
+    .todo-actions button {
+        padding: 7px 10px;
+    }
 }
 
