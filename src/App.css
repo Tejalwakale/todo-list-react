@@ -1,0 +1,312 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  text-align: center;
+  padding: 55px 20px 80px;
+  color: white;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  top: -100px;
+  left: -60px;
+}
+
+.header::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  right: -100px;
+  bottom: -180px;
+}
+
+.header h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.header p {
+  position: relative;
+  z-index: 1;
+  font-size: 17px;
+  opacity: 0.9;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+  width: 92%;
+  max-width: 750px;
+  margin: -40px auto 0;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+   ADD TODO CARD
+========================= */
+
+.add-todo {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+  margin-bottom: 22px;
+}
+
+.add-todo input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #1e293b;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.add-todo input::placeholder {
+  color: #94a3b8;
+}
+
+.add-todo input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.add-todo button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-shadow: 0 5px 15px rgba(79, 70, 229, 0.25);
+}
+
+.add-todo button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+.add-todo button:active {
+  transform: translateY(0);
+}
+
+/* =========================
+   TASK COUNT
+========================= */
+
+.task-count {
+  margin: 10px 4px 14px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================
+   TODO LIST
+========================= */
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* =========================
+   TODO ITEM
+========================= */
+
+.todo-item {
+  background: white;
+  padding: 17px 18px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+  transition: 0.2s ease;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+}
+
+.todo-content {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-content input {
+  width: 19px;
+  height: 19px;
+  cursor: pointer;
+  accent-color: #6366f1;
+  flex-shrink: 0;
+}
+
+.todo-content span {
+  font-size: 16px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* =========================
+   COMPLETED TASK
+========================= */
+
+.todo-item.completed {
+  background: #f8fafc;
+}
+
+.todo-item.completed .todo-content span {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.todo-actions button {
+  border: none;
+  padding: 8px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.todo-actions button:first-child {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.todo-actions button:first-child:hover {
+  background: #fde68a;
+  transform: translateY(-1px);
+}
+
+.todo-actions button:last-child {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.todo-actions button:last-child:hover {
+  background: #fecaca;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty-message {
+  background: white;
+  padding: 35px 20px;
+  border-radius: 14px;
+  text-align: center;
+  color: #64748b;
+  border: 1px dashed #cbd5e1;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 40px 15px 70px;
+  }
+
+  .header h1 {
+    font-size: 30px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .add-todo {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .add-todo button {
+    width: 100%;
+  }
+
+  .todo-item {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .todo-actions {
+    flex-direction: column;
+  }
+
+  .todo-actions button {
+    padding: 7px 10px;
+  }
+}
+
