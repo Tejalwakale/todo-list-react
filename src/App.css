@@ -16,9 +16,7 @@ body {
   padding-bottom: 50px;
 }
 
-/* =========================
-   HEADER
-========================= */
+/* HEADER */
 
 .header {
   text-align: center;
@@ -66,9 +64,7 @@ body {
   opacity: 0.9;
 }
 
-/* =========================
-   MAIN CONTAINER
-========================= */
+/* MAIN CONTAINER */
 
 .container {
   width: 92%;
@@ -78,9 +74,7 @@ body {
   z-index: 2;
 }
 
-/* =========================
-   ADD TODO CARD
-========================= */
+/*  ADD TODO CARD */
 
 .add-todo {
   background: white;
@@ -134,9 +128,7 @@ body {
   transform: translateY(0);
 }
 
-/* =========================
-   TASK COUNT
-========================= */
+/* TASK COUNT */
 
 .task-count {
   margin: 10px 4px 14px;
@@ -145,9 +137,7 @@ body {
   font-weight: 600;
 }
 
-/* =========================
-   TODO LIST
-========================= */
+/* TODO LIST */
 
 .todo-list {
   display: flex;
@@ -155,9 +145,7 @@ body {
   gap: 12px;
 }
 
-/* =========================
-   TODO ITEM
-========================= */
+/* TODO ITEM */
 
 .todo-item {
   background: white;
@@ -199,9 +187,7 @@ body {
   word-break: break-word;
 }
 
-/* =========================
-   COMPLETED TASK
-========================= */
+/*  COMPLETED TASK */
 
 .todo-item.completed {
   background: #f8fafc;
@@ -212,9 +198,7 @@ body {
   color: #94a3b8;
 }
 
-/* =========================
-   ACTION BUTTONS
-========================= */
+/* ACTION BUTTONS */
 
 .todo-actions {
   display: flex;
@@ -252,9 +236,7 @@ body {
   transform: translateY(-1px);
 }
 
-/* =========================
-   EMPTY STATE
-========================= */
+/* EMPTY STATE */
 
 .empty-message {
   background: white;
