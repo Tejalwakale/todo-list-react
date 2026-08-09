@@ -32,3 +32,25 @@ src/
 ├── App.jsx
 ├── App.css
 └── main.jsx
+
+## 💻 How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Tejalwakale/todo-list-react
+
+2. Go to project folder
+```bash
+cd todo-list-react
+
+3. install dependencies 
+```bash
+npm install
+
+4. Start the development server
+```bash
+npm run dev
+
+5. Open the Application 
+ open the URL shown in the terminal.
